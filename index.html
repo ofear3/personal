@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Home Page">
+    <meta name="keywords" content="Personal Portfolio, Web Developer, HTML, CSS, JavaScript, Tailwind CSS, DaisyUI">
+    <meta name="author" content="Md. Saif Al Islam">
+    <title>Home | Personal Portfolio</title>
+
+    <!-- Tailwind CSS & DaisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- External Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-base-200 text-base-content min-h-screen flex flex-col">
+
+    <!-- Responsive Navbar (Built with DaisyUI) -->
+    <header class="bg-base-100 shadow-sm sticky top-0 z-50">
+        <div class="navbar max-w-6xl mx-auto px-4">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-2 shadow">
+                        <li><a href="index.html" class="nav-link nav-link-active lg:text-base">Home</a></li>
+                        <li><a href="about.html" class="nav-link lg:text-base">About</a></li>
+                        <li><a href="portfolio.html" class="nav-link lg:text-base">Portfolio</a></li>
+                        <li><a href="services.html" class="nav-link lg:text-base">Services</a></li>
+                        <li><a href="contact.html" class="nav-link lg:text-base">Contact</a></li>
+                    </ul>
+                </div>
+                <a href="index.html" class="text-xl lg:text-2xl font-bold text-primary">Saif Portfolio</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 gap-2">
+                    <li><a href="index.html" class="nav-link nav-link-active lg:text-base lg:px-4">Home</a></li>
+                    <li><a href="about.html" class="nav-link lg:text-base lg:px-4">About</a></li>
+                    <li><a href="portfolio.html" class="nav-link lg:text-base lg:px-4">Portfolio</a></li>
+                    <li><a href="services.html" class="nav-link lg:text-base lg:px-4">Services</a></li>
+                    <li><a href="contact.html" class="nav-link lg:text-base lg:px-4">Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a href="contact.html" class="btn btn-primary btn-sm lg:btn-md">Hire Me</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+
+
+
+
+
+
+
+
+
+
+<!-- 1a. Banner Slider using DaisyUI Carousel -->
+<section class="max-w-6xl mx-auto px-4 pt-6">
+    <div class="carousel w-full rounded-xl shadow-md h-64 md:h-96">
+        <div id="slide1" class="carousel-item relative w-full">
+            <img alt="Tailwind CSS slide example" src="https://img.daisyui.com/images/stock/photo-1625726411847-8cbb60cc71e6.webp" class="w-full h-full object-cover" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 justify-between">
+                <a href="#slide4" class="btn btn-circle btn-sm md:btn-md">❮</a>
+                <a href="#slide2" class="btn btn-circle btn-sm md:btn-md">❯</a>
+            </div>
+        </div>
+        <div id="slide2" class="carousel-item relative w-full">
+            <img alt="Tailwind CSS slide example" src="https://img.daisyui.com/images/stock/photo-1609621838510-5ad474b7d25d.webp" class="w-full h-full object-cover" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 justify-between">
+                <a href="#slide1" class="btn btn-circle btn-sm md:btn-md">❮</a>
+                <a href="#slide3" class="btn btn-circle btn-sm md:btn-md">❯</a>
+            </div>
+        </div>
+        <div id="slide3" class="carousel-item relative w-full">
+            <img alt="Tailwind CSS slide example" src="https://img.daisyui.com/images/stock/photo-1414694762283-acccc27bca85.webp" class="w-full h-full object-cover" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 justify-between">
+                <a href="#slide2" class="btn btn-circle btn-sm md:btn-md">❮</a>
+                <a href="#slide4" class="btn btn-circle btn-sm md:btn-md">❯</a>
+            </div>
+        </div>
+        <div id="slide4" class="carousel-item relative w-full">
+            <img alt="Tailwind CSS slide example" src="https://img.daisyui.com/images/stock/photo-1665553365602-b2fb8e5d1707.webp" class="w-full h-full object-cover" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 justify-between">
+                <a href="#slide3" class="btn btn-circle btn-sm md:btn-md">❮</a>
+                <a href="#slide1" class="btn btn-circle btn-sm md:btn-md">❯</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+        <!-- 1b. About Me Section -->
+        <section class="max-w-6xl mx-auto px-4 py-12">
+            <div class="bg-base-100 rounded-xl shadow p-6 md:p-10 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="About Me" class="rounded-lg w-full h-72 object-cover shadow" />
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-4 text-primary">About Me</h2>
+                    <p class="mb-4 text-base-content/80">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                    <p class="mb-6 text-base-content/80">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </p>
+                    <a href="about.html" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1c. Career Mission & Vision Section -->
+        <section class="max-w-6xl mx-auto px-4 py-8">
+            <h2 class="text-3xl font-bold text-center mb-8">Career Mission &amp; Vision</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="card bg-base-100 shadow simple-card">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">My Mission</h3>
+                        <p class="text-base-content/80">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+                        </p>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow simple-card">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">My Vision</h3>
+                        <p class="text-base-content/80">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1d. Service List Section -->
+        <section class="max-w-6xl mx-auto px-4 py-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Services I Offer</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card bg-base-100 shadow simple-card">
+                    <div class="card-body">
+                        <h3 class="card-title">Web Design</h3>
+                        <p class="text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.</p>
+                        <div class="card-actions justify-end mt-4">
+                            <a href="services.html" class="btn btn-outline btn-primary btn-sm">Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow simple-card">
+                    <div class="card-body">
+                        <h3 class="card-title">Web Development</h3>
+                        <p class="text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed cursus ante dapibus diam.</p>
+                        <div class="card-actions justify-end mt-4">
+                            <a href="services.html" class="btn btn-outline btn-primary btn-sm">Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow simple-card">
+                    <div class="card-body">
+                        <h3 class="card-title">Responsive Layout</h3>
+                        <p class="text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla quis sem at nibh elementum.</p>
+                        <div class="card-actions justify-end mt-4">
+                            <a href="services.html" class="btn btn-outline btn-primary btn-sm">Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1e. Client Feedback Section -->
+        <section class="max-w-6xl mx-auto px-4 py-8">
+            <h2 class="text-3xl font-bold text-center mb-8">Client Feedback</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card bg-base-100 shadow">
+                    <div class="card-body">
+                        <p class="italic text-base-content/80">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt."</p>
+                        <h4 class="font-bold mt-3">Client One</h4>
+                        <span class="text-xs text-base-content/60">Company A</span>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow">
+                    <div class="card-body">
+                        <p class="italic text-base-content/80">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam."</p>
+                        <h4 class="font-bold mt-3">Client Two</h4>
+                        <span class="text-xs text-base-content/60">Company B</span>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow">
+                    <div class="card-body">
+                        <p class="italic text-base-content/80">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit."</p>
+                        <h4 class="font-bold mt-3">Client Three</h4>
+                        <span class="text-xs text-base-content/60">Company C</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral text-neutral-content mt-12">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-lg font-bold mb-2">Saif Portfolio</h3>
+                <p class="text-sm text-neutral-content/80">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-2">Quick Links</h3>
+                <ul class="space-y-1 text-sm">
+                    <li><a href="index.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About</a></li>
+                    <li><a href="portfolio.html" class="footer-link">Portfolio</a></li>
+                    <li><a href="services.html" class="footer-link">Services</a></li>
+                    <li><a href="contact.html" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-2">Live Date and Time</h3>
+                <p id="live-date-time" class="text-sm text-primary-content bg-primary/30 px-3 py-2 rounded"></p>
+                <p class="text-xs text-neutral-content/70 mt-3">Dhaka, Bangladesh</p>
+            </div>
+        </div>
+        <div class="border-t border-neutral-content/20 py-4 text-center text-sm">
+            <p>&copy; 2026 Saif Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

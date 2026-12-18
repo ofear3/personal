@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Education, Certifications, and Experience">
+    <meta name="keywords" content="Personal Portfolio, Web Developer, HTML, CSS, JavaScript, Tailwind CSS, DaisyUI">
+    <meta name="author" content="Md. Saif Al Islam">
+    <title>Portfolio | Personal Portfolio</title>
+
+    <!-- Tailwind CSS & DaisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- External Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-base-200 text-base-content min-h-screen flex flex-col">
+
+    <!-- Responsive Navbar (Built with DaisyUI) -->
+    <header class="bg-base-100 shadow-sm sticky top-0 z-50">
+        <div class="navbar max-w-6xl mx-auto px-4">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-2 shadow">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="portfolio.html" class="nav-link nav-link-active">Portfolio</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <a href="index.html" class="text-xl font-bold text-primary">Saif Portfolio</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 gap-2">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="portfolio.html" class="nav-link nav-link-active">Portfolio</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a href="contact.html" class="btn btn-primary btn-sm">Hire Me</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- 3a. Page Title Section -->
+        <section class="bg-primary text-primary-content py-12 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold">My Portfolio</h1>
+            <p class="mt-2 text-sm md:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </section>
+
+        <div class="max-w-6xl mx-auto px-4 py-12 space-y-12">
+            <!-- 3b. Personal Information Section -->
+            <section class="bg-base-100 rounded-xl shadow p-6 md:p-8">
+                <h2 class="text-2xl font-bold mb-4 text-primary">Personal Information</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base-content/90">
+                    <p><strong>Name:</strong> Md. Saif Al Islam</p>
+                    <p><strong>Email:</strong> example@email.com</p>
+                    <p><strong>Phone:</strong> +880 1234-567890</p>
+                    <p><strong>Address:</strong> Dhaka, Bangladesh</p>
+                    <p><strong>Role:</strong> Web Designer &amp; Developer</p>
+                    <p><strong>Availability:</strong> Open for Projects</p>
+                </div>
+            </section>
+
+            <!-- 3c. Education Information Section -->
+            <section class="bg-base-100 rounded-xl shadow p-6 md:p-8">
+                <h2 class="text-2xl font-bold mb-4 text-primary">Education Information</h2>
+                <div class="overflow-x-auto">
+                    <table class="table table-zebra">
+                        <thead>
+                            <tr>
+                                <th>Degree</th>
+                                <th>Institution</th>
+                                <th>Year</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>B.Sc. in CSE</td>
+                                <td>Lorem Ipsum University</td>
+                                <td>2022 - 2026</td>
+                                <td>Lorem ipsum dolor sit amet.</td>
+                            </tr>
+                            <tr>
+                                <td>HSC</td>
+                                <td>Lorem Ipsum College</td>
+                                <td>2019 - 2021</td>
+                                <td>Consectetur adipiscing elit.</td>
+                            </tr>
+                            <tr>
+                                <td>SSC</td>
+                                <td>Lorem Ipsum High School</td>
+                                <td>2017 - 2019</td>
+                                <td>Sed do eiusmod tempor.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 3d. Special Skill Section -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 text-primary">Special Skills</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card bg-base-100 shadow simple-card">
+                        <div class="card-body">
+                            <h3 class="card-title">Frontend Design</h3>
+                            <p class="text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-base-100 shadow simple-card">
+                        <div class="card-body">
+                            <h3 class="card-title">Clean Coding</h3>
+                            <p class="text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-base-100 shadow simple-card">
+                        <div class="card-body">
+                            <h3 class="card-title">UI Optimization</h3>
+                            <p class="text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3e. Training Certification Section using DaisyUI Modal -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 text-primary">Training &amp; Certifications</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card bg-base-100 shadow">
+                        <div class="card-body">
+                            <h3 class="card-title">Web Design Certificate</h3>
+                            <p class="text-sm text-base-content/80">Lorem ipsum dolor sit amet, consectetur.</p>
+                            <div class="card-actions justify-end mt-4">
+                                <button class="btn btn-primary btn-sm" onclick="cert_modal_1.showModal()">View Certificate</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card bg-base-100 shadow">
+                        <div class="card-body">
+                            <h3 class="card-title">JavaScript Basics</h3>
+                            <p class="text-sm text-base-content/80">Lorem ipsum dolor sit amet, consectetur.</p>
+                            <div class="card-actions justify-end mt-4">
+                                <button class="btn btn-primary btn-sm" onclick="cert_modal_2.showModal()">View Certificate</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card bg-base-100 shadow">
+                        <div class="card-body">
+                            <h3 class="card-title">Tailwind CSS Training</h3>
+                            <p class="text-sm text-base-content/80">Lorem ipsum dolor sit amet, consectetur.</p>
+                            <div class="card-actions justify-end mt-4">
+                                <button class="btn btn-primary btn-sm" onclick="cert_modal_3.showModal()">View Certificate</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DaisyUI Modal 1 -->
+                <dialog id="cert_modal_1" class="modal">
+                    <div class="modal-box">
+                        <h3 class="text-lg font-bold">Web Design Certificate</h3>
+                        <p class="py-4 text-base-content/80">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        </p>
+                        <p class="text-sm font-semibold">Issued Year: 2025</p>
+                        <div class="modal-action">
+                            <form method="dialog">
+                                <button class="btn">Close</button>
+                            </form>
+                        </div>
+                    </div>
+                </dialog>
+
+                <!-- DaisyUI Modal 2 -->
+                <dialog id="cert_modal_2" class="modal">
+                    <div class="modal-box">
+                        <h3 class="text-lg font-bold">JavaScript Basics Certificate</h3>
+                        <p class="py-4 text-base-content/80">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation.
+                        </p>
+                        <p class="text-sm font-semibold">Issued Year: 2025</p>
+                        <div class="modal-action">
+                            <form method="dialog">
+                                <button class="btn">Close</button>
+                            </form>
+                        </div>
+                    </div>
+                </dialog>
+
+                <!-- DaisyUI Modal 3 -->
+                <dialog id="cert_modal_3" class="modal">
+                    <div class="modal-box">
+                        <h3 class="text-lg font-bold">Tailwind CSS Training Certificate</h3>
+                        <p class="py-4 text-base-content/80">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.
+                        </p>
+                        <p class="text-sm font-semibold">Issued Year: 2026</p>
+                        <div class="modal-action">
+                            <form method="dialog">
+                                <button class="btn">Close</button>
+                            </form>
+                        </div>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 3f. Working Experience Section -->
+            <section class="bg-base-100 rounded-xl shadow p-6 md:p-8">
+                <h2 class="text-2xl font-bold mb-6 text-primary">Working Experience</h2>
+                <div class="space-y-6">
+                    <div class="border-l-4 border-primary pl-4">
+                        <h3 class="font-bold text-lg">Junior Web Developer - Alpha Corp</h3>
+                        <p class="text-sm text-base-content/60">2025 - Present</p>
+                        <p class="text-base-content/80 mt-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+                    </div>
+                    <div class="border-l-4 border-primary pl-4">
+                        <h3 class="font-bold text-lg">Frontend Intern - Beta Tech</h3>
+                        <p class="text-sm text-base-content/60">2024 - 2025</p>
+                        <p class="text-base-content/80 mt-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral text-neutral-content mt-12">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-lg font-bold mb-2">Saif Portfolio</h3>
+                <p class="text-sm text-neutral-content/80">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-2">Quick Links</h3>
+                <ul class="space-y-1 text-sm">
+                    <li><a href="index.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About</a></li>
+                    <li><a href="portfolio.html" class="footer-link">Portfolio</a></li>
+                    <li><a href="services.html" class="footer-link">Services</a></li>
+                    <li><a href="contact.html" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-2">Live Date and Time</h3>
+                <p id="live-date-time" class="text-sm text-primary-content bg-primary/30 px-3 py-2 rounded"></p>
+                <p class="text-xs text-neutral-content/70 mt-3">Dhaka, Bangladesh</p>
+            </div>
+        </div>
+        <div class="border-t border-neutral-content/20 py-4 text-center text-sm">
+            <p>&copy; 2026 Saif Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

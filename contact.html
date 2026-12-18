@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Information, Form, and Google Map">
+    <meta name="keywords" content="Personal Portfolio, Web Developer, HTML, CSS, JavaScript, Tailwind CSS, DaisyUI">
+    <meta name="author" content="Md. Saif Al Islam">
+    <title>Contact | Personal Portfolio</title>
+
+    <!-- Tailwind CSS & DaisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- External Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-base-200 text-base-content min-h-screen flex flex-col">
+
+    <!-- Responsive Navbar (Built with DaisyUI) -->
+    <header class="bg-base-100 shadow-sm sticky top-0 z-50">
+        <div class="navbar max-w-6xl mx-auto px-4">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-2 shadow">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="contact.html" class="nav-link nav-link-active">Contact</a></li>
+                    </ul>
+                </div>
+                <a href="index.html" class="text-xl font-bold text-primary">Saif Portfolio</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 gap-2">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="contact.html" class="nav-link nav-link-active">Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a href="contact.html" class="btn btn-primary btn-sm">Hire Me</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- 5a. Page Title Section -->
+        <section class="bg-primary text-primary-content py-12 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold">Contact Me</h1>
+            <p class="mt-2 text-sm md:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </section>
+
+        <section class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- 5b. Direct Contact Information Section -->
+            <div class="bg-base-100 rounded-xl shadow p-6 md:p-8 space-y-4">
+                <h2 class="text-2xl font-bold text-primary">Direct Contact Information</h2>
+                <p class="text-base-content/80">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Reach out anytime using the details below.</p>
+                <div class="space-y-3 pt-2">
+                    <p><strong>Email:</strong> example@email.com</p>
+                    <p><strong>Phone:</strong> +880 1234-567890</p>
+                    <p><strong>Address:</strong> Dhaka, Bangladesh</p>
+                    <p><strong>Working Hours:</strong> Saturday - Thursday, 9:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+
+            <!-- 5c. Contact Form Section with 5e. JavaScript Validation -->
+            <div class="bg-base-100 rounded-xl shadow p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-primary mb-4">Send a Message</h2>
+
+                <div id="successMessage" class="alert alert-success mb-4 hidden">
+                    <span>Thank you! Your message has been submitted successfully.</span>
+                </div>
+
+                <form id="contactForm" class="space-y-4" novalidate>
+                    <div>
+                        <label for="fullName" class="label font-semibold">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" class="input input-bordered w-full" />
+                        <p id="nameError" class="error-text"></p>
+                    </div>
+                    <div>
+                        <label for="email" class="label font-semibold">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" class="input input-bordered w-full" />
+                        <p id="emailError" class="error-text"></p>
+                    </div>
+                    <div>
+                        <label for="phone" class="label font-semibold">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" class="input input-bordered w-full" />
+                        <p id="phoneError" class="error-text"></p>
+                    </div>
+                    <div>
+                        <label for="address" class="label font-semibold">Address</label>
+                        <input type="text" id="address" placeholder="Enter your address" class="input input-bordered w-full" />
+                        <p id="addressError" class="error-text"></p>
+                    </div>
+                    <div>
+                        <label for="message" class="label font-semibold">Message</label>
+                        <textarea id="message" rows="4" placeholder="Write your message" class="textarea textarea-bordered w-full"></textarea>
+                        <p id="messageError" class="error-text"></p>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full">Submit Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 5d. Google Map Section -->
+        <section class="max-w-6xl mx-auto px-4 pb-12">
+            <div class="bg-base-100 rounded-xl shadow p-4">
+                <h2 class="text-2xl font-bold text-primary mb-4 px-2">Location Map</h2>
+                <div class="w-full h-80 rounded-lg overflow-hidden">
+                    <iframe
+                        title="Google Map - Dhaka, Bangladesh"
+                        src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1206.4098788128244!2d90.42338743874436!3d23.790879214071023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjPCsDQ3JzI5LjgiTiA5MMKwMjUnMzAuNiJF!5e0!3m2!1sbn!2sbd!4v1797618310486!5m2!1sbn!2sbd"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral text-neutral-content mt-12">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-lg font-bold mb-2">Saif Portfolio</h3>
+                <p class="text-sm text-neutral-content/80">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-2">Quick Links</h3>
+                <ul class="space-y-1 text-sm">
+                    <li><a href="index.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About</a></li>
+                    <li><a href="portfolio.html" class="footer-link">Portfolio</a></li>
+                    <li><a href="services.html" class="footer-link">Services</a></li>
+                    <li><a href="contact.html" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-2">Live Date and Time</h3>
+                <p id="live-date-time" class="text-sm text-primary-content bg-primary/30 px-3 py-2 rounded"></p>
+                <p class="text-xs text-neutral-content/70 mt-3">Dhaka, Bangladesh</p>
+            </div>
+        </div>
+        <div class="border-t border-neutral-content/20 py-4 text-center text-sm">
+            <p>&copy; 2026 Saif Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

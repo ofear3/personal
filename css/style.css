@@ -1,0 +1,51 @@
+/* External CSS for Personal Portfolio Website */
+/* Clean and simple styles alongside Tailwind CSS & DaisyUI */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hover effect for navigation links */
+.nav-link:hover {
+    color: #2563eb;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Active navigation link */
+.nav-link-active {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+/* Hover effect for footer links */
+.footer-link:hover {
+    color: #60a5fa;
+    text-decoration: underline;
+}
+
+/* Subtle hover lift for cards */
+.simple-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.simple-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Error message text */
+.error-text {
+    color: #dc2626;
+    font-size: 0.875rem;
+    margin-top: 4px;
+    display: none;
+}
+
+.error-text.show {
+    display: block;
+}
